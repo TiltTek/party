@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=b3bedb432686f38c6e4aced3df0d0e6abad343159a8e32e3ecaca8978e0aa22f -->
+<!-- phil-dev source-sha256=81e89d033907802c970ac9f08b8274c3b51c426946504f6814960e50c23d5449 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,7 +7,14 @@ Tous les changements notables de `tilttek/party` seront consignés dans ce fichi
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.1.2-alpha - 2026-12-26
+
+### Sécurité
+
+- Exige `tilttek/rpg-systems` 0.2.0-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus
+  acceptées.
+
+## 0.1.1-alpha - 2026-12-08
 
 ### Sécurité
 
